@@ -1,0 +1,9 @@
+# Web 界面（Gradio）
+gradio>=4.44.0
+# 图片读取/预处理
+pillow>=10.0.0
+numpy>=1.24.0
+# WD14 ONNX 推理（CPU 即可，不需要 torch / 显卡）
+onnxruntime>=1.15.0
+# 模型自动下载（可选：不装就得手动放 model.onnx + selected_tags.csv）
+huggingface_hub>=0.23.0
